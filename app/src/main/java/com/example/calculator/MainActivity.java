@@ -45,8 +45,8 @@ public class MainActivity extends AppCompatActivity {
                 double num1 = !num_1.getText().toString().isEmpty() ? Double.parseDouble(num_1.getText().toString()) : 0;
                 double num2 = !num_2.getText().toString().isEmpty() ? Double.parseDouble(num_2.getText().toString()) : 0;
                 double res = num1 + num2;
-                String strResult = Double.toString(res);
-                answer_var.setText(strResult);
+                String plus_res = Double.toString(res);
+                answer_var.setText(plus_res);
             }
         });
         minus_sign.setOnClickListener(new View.OnClickListener() {
@@ -56,8 +56,8 @@ public class MainActivity extends AppCompatActivity {
                 double num1 = !num_1.getText().toString().isEmpty() ? Double.parseDouble(num_1.getText().toString()) : 0;
                 double num2 = !num_2.getText().toString().isEmpty() ? Double.parseDouble(num_2.getText().toString()) : 0;
                 double res = num1 - num2;
-                String strResult = Double.toString(res);
-                answer_var.setText(strResult);
+                String minus_res = Double.toString(res);
+                answer_var.setText(minus_res);
             }
         });
         more_sign.setOnClickListener(new View.OnClickListener() {
@@ -67,8 +67,8 @@ public class MainActivity extends AppCompatActivity {
                 double num1 = !num_1.getText().toString().isEmpty() ? Double.parseDouble(num_1.getText().toString()) : 0;
                 double num2 = !num_2.getText().toString().isEmpty() ? Double.parseDouble(num_2.getText().toString()) : 0;
                 double res = num1 * num2;
-                String strResult = Double.toString(Math.round(res * 10000.0) / 10000.0);
-                answer_var.setText(strResult);
+                String more_res = Double.toString(Math.round(res * 10000.0) / 10000.0);
+                answer_var.setText(more_res);
             }
         });
         cut_sign.setOnClickListener(new View.OnClickListener() {
@@ -79,8 +79,8 @@ public class MainActivity extends AppCompatActivity {
                 double num2 = !num_2.getText().toString().isEmpty() ? Double.parseDouble(num_2.getText().toString()) : 0;
                 if (num2 != 0) {
                     double res = num1 / num2;
-                    String strResult = Double.toString(Math.round(res * 10000.0) / 10000.0);
-                    answer_var.setText(strResult);
+                    String cut_res = Double.toString(Math.round(res * 10000.0) / 10000.0);
+                    answer_var.setText(cut_res);
                 } else {
                     answer_var.setText("Делить на 0 нельзя");
                 }
@@ -91,6 +91,7 @@ public class MainActivity extends AppCompatActivity {
             public void onClick(View v) {
                 num_1.setText("");
                 num_2.setText("");
+                answer_var.setText("");
             }
         });
     }
